@@ -1,0 +1,97 @@
+/* Import Font Keren (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary-color: #6284ed;
+    --secondary-color: #858796;
+    --bg-color: #f8f9fc;
+    --sidebar-width: 250px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    height: 100vh;
+    width: var(--sidebar-width);
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: linear-gradient(180deg, #4e73df 10%, #306fc8 100%);
+    color: white;
+    padding-top: 20px;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.sidebar h4 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.sidebar a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
+    display: block;
+    transition: 0.3s;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-left: 4px solid white;
+}
+
+.sidebar i {
+    margin-right: 10px;
+    width: 20px;
+}
+
+/* Content Styling */
+.content {
+    margin-left: var(--sidebar-width);
+    padding: 30px;
+    transition: 0.3s;
+}
+
+/* Card Modern */
+.card-modern {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+    transition: transform 0.3s;
+    background: white;
+    margin-bottom: 20px;
+}
+
+.card-modern:hover {
+    transform: translateY(-5px);
+}
+
+.card-header-modern {
+    background-color: white;
+    border-bottom: 1px solid #e3e6f0;
+    padding: 20px;
+    font-weight: 600;
+    color: #4e73df;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+/* Login Page Styling */
+.bg-login {
+    background: linear-gradient(135deg, #456ad9 0%, #2282be 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
